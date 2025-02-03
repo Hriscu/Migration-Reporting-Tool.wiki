@@ -1,12 +1,12 @@
 <html>
 <body>
-<!--StartFragment--><html><head></head><body><p>= MiRT (Migration Reporting Tool) =</p>
-<p><h1>Overview</h1>
+<!--StartFragment--><html><head></head><body><p> <h1>MiRT (Migration Reporting Tool)</h1></p>
+<p><h2>Overview</h2>
 Considering observations provided by users (e.g., messages posted on a social network) or various sensors, MiRT is an intelligent web system capable of generating in real-time an interactive map regarding migrations performed by various entities (birds, humans, robots, extraterrestrial beings) in specific contexts (season, work, political factors, calamities).</p>
 <p>Migration-related events can be reported directly, with GPS information and optional metadata, through the platform or using the <strong>#mig-here</strong> hashtag on existing social web applications (Instagram, Twitter, Vimeo). The platform offers statistics and visualizations on migratory habits, covering geographical areas, climate, seasons, user comments, images, videos, etc., accessible via a SPARQL endpoint enhanced with knowledge from DBpedia and/or Wikidata.</p>
 <p><em>Bonus:</em> The project includes a stream processing approach. <a href="https://github.com/Hriscu/Migration-Reporting-Tool/tree/main/docs/Bonus_stream">Stream Processing Details</a></p>
-<p>== Requirements ==</p>
-<p>=== Core Requirements ===</p>
+<p><h2> Requirements </h2></p>
+<p><h3> Core Requirements </h3></p>
 <ul>
 <li>✔️ A (micro-)service-based web application using social and semantic web technologies.</li>
 <li>✔️ Project proposal adoption limited to 4 teams, each with 2 members.</li>
@@ -16,7 +16,7 @@ Considering observations provided by users (e.g., messages posted on a social ne
 <li>✔️ Resources will have generated URLs and/or QR codes.</li>
 <li>✔️ Open-source licensing under Creative Commons and relevant software licenses.</li>
 </ul>
-<p>=== Advanced Requirements ===</p>
+<p><h3> Advanced Requirements </h3></p>
 <ul>
 <li>⌛ Use of exotic programming paradigms (functional, distributed, parallel, reactive).</li>
 <li>⌛ Cloud-based solutions for RDF data storage and app deployment.</li>
@@ -26,7 +26,7 @@ Considering observations provided by users (e.g., messages posted on a social ne
 <li>✔️ Implementation maturity assessed via quality checklists.</li>
 <li>⌛ Overall impression based on usability, performance, and further development potential.</li>
 </ul>
-<p>== Deliverables &amp; Calendar ==</p>
+<p><h2> Deliverables &amp; Calendar </h2></p>
 <p>At the end of semester week #17, teams must deliver:</p>
 <ol>
 <li>⌛ A public wiki documenting the project’s progress, tagged with <code inline="">project</code>, <code inline="">infoiasi</code>, <code inline="">wade</code>, and <code inline="">web</code>.</li>
@@ -44,7 +44,7 @@ Considering observations provided by users (e.g., messages posted on a social ne
 <li>⌛ Fully implemented and deployed cloud-based solution.</li>
 </ol>
 <p><a href="https://github.com/Hriscu/Migration-Reporting-Tool/tree/main/docs/Technical%20report%20%2B%20user%20guide">Technical Report &amp; User Guide</a></p>
-<p>== 💎 Bonuses ==</p>
+<p><h2> 💎 Bonuses </h2></p>
 <ul>
 <li>⌛ SHACL for RDF validation</li>
 <li>⌛ Decentralized approach using Solid</li>
@@ -53,23 +53,23 @@ Considering observations provided by users (e.g., messages posted on a social ne
 <li>⌛ Statecharts for system modeling</li>
 <li>⌛ Focus on interoperability, performance, security</li>
 </ul>
-<p>== Tags ==</p>
+<p><h2> Tags </h2></p>
 <ul>
 <li><code inline="">project</code></li>
 <li><code inline="">infoiasi</code></li>
 <li><code inline="">wade</code></li>
 <li><code inline="">web</code></li>
 </ul>
-<p>== Progress ==
+<p><h2> Progress </h2>
 Documented in milestones with completion dates and responsible team members.</p>
-<p>== Tech Stack ==</p>
+<p><h2> Tech Stack </h2></p>
 <ul>
 <li><strong>Client:</strong> <a href="https://reactjs.org/">React.js</a></li>
 <li><strong>Server:</strong> <a href="https://www.djangoproject.com/">Django</a></li>
 <li><strong>Database:</strong> <a href="https://www.mongodb.com/products/platform/atlas-database">MongoDB</a></li>
 <li><strong>DevOps:</strong> Cloud deployment (Heroku)</li>
 </ul>
-<p>== Color Reference ==</p>
+<p><h2> Color Reference </h2></p>
 
 Color | Hex
 -- | --
@@ -79,7 +79,7 @@ Accent Color | #008000
 Text Color | #491c81
 
 
-<p>== Environment Variables ==</p>
+<p><h2> Environment Variables </h2></p>
 <ul>
 <li><code inline="">API_KEY</code></li>
 <li><code inline="">REDDIT_CLIENT_ID</code></li>
@@ -88,15 +88,15 @@ Text Color | #491c81
 <li><code inline="">MONGO_URI</code></li>
 <li><code inline="">MONGO_DB_NAME</code></li>
 </ul>
-<p>== License ==
+<p><h2> License </h2>
 Distributed under the MIT License. <a href="https://github.com/Hriscu/Migration-Reporting-Tool/blob/main/LICENSE">See LICENSE</a></p>
-<p>== Contact ==</p>
+<p><h2> Contact </h2></p>
 <ul>
 <li><strong>Hriscu Alexandru-Gabriel:</strong> <a href="mailto:hriscu853@gmail.com">hriscu853@gmail.com</a></li>
 <li><strong>Iațu Antonio:</strong> <a href="mailto:antonio.iatu@yahoo.com">antonio.iatu@yahoo.com</a></li>
 <li><a href="https://github.com/Hriscu/Migration-Reporting-Tool">Project Repository</a></li>
 </ul>
-<p>== Acknowledgements ==</p>
+<p><h2> Acknowledgements </h2></p>
 <ul>
 <li><a href="https://swagger.io/">Swagger</a></li>
 <li><a href="https://app.diagrams.net/">drawio</a></li>
@@ -112,16 +112,16 @@ Distributed under the MIT License. <a href="https://github.com/Hriscu/Migration-
 </body>
 </html>= MiRT (Migration Reporting Tool) =
 
-== Overview ==
+<h2> Overview </h2>
 Considering observations provided by users (e.g., messages posted on a social network) or various sensors, MiRT is an intelligent web system capable of generating in real-time an interactive map regarding migrations performed by various entities (birds, humans, robots, extraterrestrial beings) in specific contexts (season, work, political factors, calamities).
 
 Migration-related events can be reported directly, with GPS information and optional metadata, through the platform or using the **#mig-here** hashtag on existing social web applications (Instagram, Twitter, Vimeo). The platform offers statistics and visualizations on migratory habits, covering geographical areas, climate, seasons, user comments, images, videos, etc., accessible via a SPARQL endpoint enhanced with knowledge from DBpedia and/or Wikidata.
 
 *Bonus:* The project includes a stream processing approach. [[Stream Processing Details](https://github.com/Hriscu/Migration-Reporting-Tool/tree/main/docs/Bonus_stream)](https://github.com/Hriscu/Migration-Reporting-Tool/tree/main/docs/Bonus_stream)
 
-== Requirements ==
+<h2> Requirements </h2>
 
-=== Core Requirements ===
+<h3> Core Requirements </h3>
 * ✔️ A (micro-)service-based web application using social and semantic web technologies.
 * ✔️ Project proposal adoption limited to 4 teams, each with 2 members.
 * ✔️ Full functionality must be demonstrated as per project specifications discussed in WADe labs.
@@ -130,7 +130,7 @@ Migration-related events can be reported directly, with GPS information and opti
 * ✔️ Resources will have generated URLs and/or QR codes.
 * ✔️ Open-source licensing under Creative Commons and relevant software licenses.
 
-=== Advanced Requirements ===
+<h3> Advanced Requirements </h3>
 * ⌛ Use of exotic programming paradigms (functional, distributed, parallel, reactive).
 * ⌛ Cloud-based solutions for RDF data storage and app deployment.
 * ⌛ Application of specific design patterns in architecture and knowledge modeling.
@@ -139,7 +139,7 @@ Migration-related events can be reported directly, with GPS information and opti
 * ✔️ Implementation maturity assessed via quality checklists.
 * ⌛ Overall impression based on usability, performance, and further development potential.
 
-== Deliverables & Calendar ==
+<h2> Deliverables & Calendar </h2>
 
 At the end of semester week #17, teams must deliver:
 
@@ -156,7 +156,7 @@ At the end of semester week #17, teams must deliver:
 
 [[Technical Report & User Guide](https://github.com/Hriscu/Migration-Reporting-Tool/tree/main/docs/Technical%20report%20%2B%20user%20guide)](https://github.com/Hriscu/Migration-Reporting-Tool/tree/main/docs/Technical%20report%20%2B%20user%20guide)
 
-== 💎 Bonuses ==
+<h2> 💎 Bonuses </h2>
 * ⌛ SHACL for RDF validation
 * ⌛ Decentralized approach using Solid
 * ✔️ Machine learning for LDA topic modeling (Reddit comments)
@@ -164,22 +164,22 @@ At the end of semester week #17, teams must deliver:
 * ⌛ Statecharts for system modeling
 * ⌛ Focus on interoperability, performance, security
 
-== Tags ==
+<h2> Tags </h2>
 * `project`
 * `infoiasi`
 * `wade`
 * `web`
 
-== Progress ==
+<h2> Progress </h2>
 Documented in milestones with completion dates and responsible team members.
 
-== Tech Stack ==
+<h2> Tech Stack </h2>
 * **Client:** [[React.js](https://reactjs.org/)](https://reactjs.org)
 * **Server:** [[Django](https://www.djangoproject.com/)](https://www.djangoproject.com/)
 * **Database:** [[MongoDB](https://www.mongodb.com/products/platform/atlas-database)](https://www.mongodb.com/products/platform/atlas-database)
 * **DevOps:** Cloud deployment (Heroku)
 
-== Color Reference ==
+<h2> Color Reference </h2>
 | Color             | Hex      |
 |-------------------|----------|
 | Primary Color     | #FFFFFF  |
@@ -187,7 +187,7 @@ Documented in milestones with completion dates and responsible team members.
 | Accent Color      | #008000  |
 | Text Color        | #491c81  |
 
-== Environment Variables ==
+</h2> Environment Variables </h2>
 * `API_KEY`
 * `REDDIT_CLIENT_ID`
 * `REDDIT_CLIENT_SECRET`
@@ -195,15 +195,15 @@ Documented in milestones with completion dates and responsible team members.
 * `MONGO_URI`
 * `MONGO_DB_NAME`
 
-== License ==
+<h2> License </h2>
 Distributed under the MIT License. [[See LICENSE](https://github.com/Hriscu/Migration-Reporting-Tool/blob/main/LICENSE)](https://github.com/Hriscu/Migration-Reporting-Tool/blob/main/LICENSE)
 
-== Contact ==
+<h2> Contact </h2>
 * **Hriscu Alexandru-Gabriel:** [hriscu853@gmail.com](mailto:hriscu853@gmail.com)
 * **Iațu Antonio:** [antonio.iatu@yahoo.com](mailto:antonio.iatu@yahoo.com)
 * [[Project Repository](https://github.com/Hriscu/Migration-Reporting-Tool)](https://github.com/Hriscu/Migration-Reporting-Tool)
 
-== Acknowledgements ==
+<h2> Acknowledgements </h2>
 * [[Swagger](https://swagger.io/)](https://swagger.io/)
 * [[drawio](https://app.diagrams.net/)](https://app.diagrams.net/)
 * [[geoPy](https://geopy.readthedocs.io/en/stable/)](https://geopy.readthedocs.io/en/stable/)
