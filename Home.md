@@ -46,7 +46,7 @@ Considering observations provided by users (e.g., messages posted on a social ne
 <p><a href="https://github.com/Hriscu/Migration-Reporting-Tool/tree/main/docs/Technical%20report%20%2B%20user%20guide">Technical Report &amp; User Guide</a></p>
 <p><h2> 💎 Bonuses </h2></p>
 <ul>
-<li>✔️ SHACL for RDF validation</li>
+<li>✔️ SHACL for RDF validation (birds and locations)</li>
 <li>⌛ Decentralized approach using Solid</li>
 <li>✔️ Machine learning for LDA topic modeling (Reddit comments)</li>
 <li>✔️ User experience enhancements (responsive design, user personas, color schemes)</li>
