@@ -41,7 +41,7 @@ Considering observations provided by users (e.g., messages posted on a social ne
 <li>User guide with case studies and demo video</li>
 </ul>
 </li>
-<li>✔️ Fully implemented and deployed cloud-based solution. <a href="https://youtu.be/T-z76QYaOJA">Technical Report &amp; User Guide</a></li>
+<li>✔️ Fully implemented and deployed cloud-based solution. <a href="https://youtu.be/T-z76QYaOJA">Demo MIRT app</a></li>
 </ol>
 <p><a href="https://github.com/Hriscu/Migration-Reporting-Tool/tree/main/docs/Technical%20report%20%2B%20user%20guide">Technical Report &amp; User Guide</a></p>
 <p><h2> 💎 Bonuses </h2></p>
