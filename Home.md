@@ -1,6 +1,6 @@
 <html>
 <body>
-<!--StartFragment--><html><head></head><body><p> MiRT (Migration Reporting Tool)</p>
+<!--StartFragment--><html><head></head><body><p><h1> MiRT (Migration Reporting Tool)</h1></p>
 <p><h2>Overview</h2>
 Considering observations provided by users (e.g., messages posted on a social network) or various sensors, MiRT is an intelligent web system capable of generating in real-time an interactive map regarding migrations performed by various entities (birds, humans, robots, extraterrestrial beings) in specific contexts (season, work, political factors, calamities).</p>
 <p>Migration-related events can be reported directly, with GPS information and optional metadata, through the platform or using the <strong>#mig-here</strong> hashtag on existing social web applications (Instagram, Twitter, Vimeo). The platform offers statistics and visualizations on migratory habits, covering geographical areas, climate, seasons, user comments, images, videos, etc., accessible via a SPARQL endpoint enhanced with knowledge from DBpedia and/or Wikidata.</p>
