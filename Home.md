@@ -32,7 +32,7 @@ Considering observations provided by users (e.g., messages posted on a social ne
 <li>✔️ A public wiki documenting the project’s progress, tagged with <code inline="">project</code>, <code inline="">infoiasi</code>, <code inline="">wade</code>, and <code inline="">web</code>.</li>
 <li>✔️ General service-oriented architecture and design diagrams. <a href="https://github.com/Hriscu/Migration-Reporting-Tool/tree/main/docs/Software%20architecture%20diagrams">Architecture Diagrams</a></li>
 <li>✔️ OpenAPI specification or GraphQL schema with usage examples. <a href="https://github.com/Hriscu/Migration-Reporting-Tool/tree/main/docs/OpenAPI_Swagger">OpenAPI Documentation</a></li>
-<li>⌛ Scholarly HTML technical report covering:
+<li>✔️ Scholarly HTML technical report covering:
 <ul>
 <li>Internal data structures</li>
 <li>API technical details (REST/GraphQL)</li>
@@ -41,12 +41,12 @@ Considering observations provided by users (e.g., messages posted on a social ne
 <li>User guide with case studies and demo video</li>
 </ul>
 </li>
-<li>⌛ Fully implemented and deployed cloud-based solution.</li>
+<li>✔️ Fully implemented and deployed cloud-based solution.</li>
 </ol>
 <p><a href="https://github.com/Hriscu/Migration-Reporting-Tool/tree/main/docs/Technical%20report%20%2B%20user%20guide">Technical Report &amp; User Guide</a></p>
 <p><h2> 💎 Bonuses </h2></p>
 <ul>
-<li>⌛ SHACL for RDF validation</li>
+<li>✔️ SHACL for RDF validation</li>
 <li>⌛ Decentralized approach using Solid</li>
 <li>✔️ Machine learning for LDA topic modeling (Reddit comments)</li>
 <li>✔️ User experience enhancements (responsive design, user personas, color schemes)</li>
@@ -176,12 +176,16 @@ The project is being developed in multiple phases:
    * **Completed on:** 03/02/2025
    * **Handled by:** Iațu Antonio
 
+### Adopting SHACL to validate RDF data (birds and locations)
+   * **Completed on:** 03/02/2025
+   * **Handled by:** Iațu Antonio
+
 <p><h2> Tech Stack </h2></p>
 <ul>
 <li><strong>Client:</strong> <a href="https://reactjs.org/">React.js</a></li>
 <li><strong>Server:</strong> <a href="https://www.djangoproject.com/">Django</a></li>
-<li><strong>Database:</strong> <a href="https://www.mongodb.com/products/platform/atlas-database">MongoDB</a></li>
-<li><strong>DevOps:</strong> Cloud deployment (Heroku)</li>
+<li><strong>Database:</strong> <a href="https://www.mongodb.com/products/platform/atlas-database">MongoDB</a>, <a href="https://jena.apache.org/documentation/fuseki2/">Fuseki</a>, <a href="https://cloud.google.com/compute/docs/instances">Google Cloud VM Instances</a></li>
+<li><strong>DevOps:</strong> Cloud deployment (<a href="https://devcenter.heroku.com/">Heroku</a>)</li>
 </ul>
 <p><h2> Color Reference </h2></p>
 
