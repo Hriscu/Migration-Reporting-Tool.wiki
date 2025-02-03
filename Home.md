@@ -29,7 +29,7 @@ Considering observations provided by users (e.g., messages posted on a social ne
 <p><h2> Deliverables &amp; Calendar </h2></p>
 <p>At the end of semester week #17, teams must deliver:</p>
 <ol>
-<li>⌛ A public wiki documenting the project’s progress, tagged with <code inline="">project</code>, <code inline="">infoiasi</code>, <code inline="">wade</code>, and <code inline="">web</code>.</li>
+<li>✔️ A public wiki documenting the project’s progress, tagged with <code inline="">project</code>, <code inline="">infoiasi</code>, <code inline="">wade</code>, and <code inline="">web</code>.</li>
 <li>✔️ General service-oriented architecture and design diagrams. <a href="https://github.com/Hriscu/Migration-Reporting-Tool/tree/main/docs/Software%20architecture%20diagrams">Architecture Diagrams</a></li>
 <li>✔️ OpenAPI specification or GraphQL schema with usage examples. <a href="https://github.com/Hriscu/Migration-Reporting-Tool/tree/main/docs/OpenAPI_Swagger">OpenAPI Documentation</a></li>
 <li>⌛ Scholarly HTML technical report covering:
