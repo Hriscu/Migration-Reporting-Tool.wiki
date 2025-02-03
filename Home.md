@@ -11,15 +11,15 @@ Considering observations provided by users (e.g., messages posted on a social ne
 <li>✔️ A (micro-)service-based web application using social and semantic web technologies.</li>
 <li>✔️ Project proposal adoption limited to 4 teams, each with 2 members.</li>
 <li>✔️ Full functionality must be demonstrated as per project specifications discussed in WADe labs.</li>
-<li>⌛ Follows modern web engineering practices (documentation, TDD, modularity, etc.) with source code managed via platforms like GitHub.</li>
-<li>⌛ Valid HTML5 code with schema.org and RDFa constructs.</li>
+<li>✔️ Follows modern web engineering practices (documentation, TDD, modularity, etc.) with source code managed via platforms like GitHub.</li>
+<li>✔️ Valid HTML5 code with schema.org and RDFa constructs.</li>
 <li>✔️ Resources will have generated URLs and/or QR codes.</li>
 <li>✔️ Open-source licensing under Creative Commons and relevant software licenses.</li>
 </ul>
 <p><h3> Advanced Requirements </h3></p>
 <ul>
 <li>⌛ Use of exotic programming paradigms (functional, distributed, parallel, reactive).</li>
-<li>⌛ Cloud-based solutions for RDF data storage and app deployment.</li>
+<li>✔️ Cloud-based solutions for RDF data storage and app deployment.</li>
 <li>⌛ Application of specific design patterns in architecture and knowledge modeling.</li>
 <li>✔️ Creativity and social impact are evaluated.</li>
 <li>✔️ Teamwork is essential, with penalties for solo projects.</li>
