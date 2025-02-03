@@ -136,9 +136,46 @@ The project is being developed in multiple phases:
    * **Completed on:** 02/02/2025
    * **Handled by:** Iațu Antonio
 
-### Preparing Deliverables
+### Preparing Software Diagrams
    * **Completed on:** 02/02/2025
    * **Handled by:** Hriscu Alexandru-Gabriel
+
+### Preparing Personas
+   * **Completed on:** 02/02/2025
+   * **Handled by:** Hriscu Alexandru-Gabriel
+
+### Preparing User Guide
+   * **Completed on:** 02-03/02/2025
+   * **Handled by:** Hriscu Alexandru-Gabriel & Iațu Antonio
+
+### Preparing Technical Report
+   * **Completed on:** 02-03/02/2025
+   * **Handled by:** Hriscu Alexandru-Gabriel & Iațu Antonio
+
+### Making OpenAPI specification for the REST API (Swagger)
+   * **Completed on:** 03/02/2025
+   * **Handled by:** Hriscu Alexandru-Gabriel
+
+### Test UserMonitor cloud
+   * **Completed on:** 03/02/2025
+   * **Handled by:** Iațu Antonio
+
+### Making schema.org and RDFa
+   * **Completed on:** 03/02/2025
+   * **Handled by:** Iațu Antonio
+
+### Fix UI
+   * **Completed on:** 03/02/2025
+   * **Handled by:** Iațu Antonio
+
+### Preparing Wiki
+   * **Completed on:** 03/02/2025
+   * **Handled by:** Hriscu Alexandru-Gabriel
+
+### Making Video demonstration
+   * **Completed on:** 03/02/2025
+   * **Handled by:** Iațu Antonio
+
 <p><h2> Tech Stack </h2></p>
 <ul>
 <li><strong>Client:</strong> <a href="https://reactjs.org/">React.js</a></li>
