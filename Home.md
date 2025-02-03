@@ -60,8 +60,85 @@ Considering observations provided by users (e.g., messages posted on a social ne
 <li><code inline="">wade</code></li>
 <li><code inline="">web</code></li>
 </ul>
-<p><h2> Progress </h2>
-Documented in milestones with completion dates and responsible team members.</p>
+<h2>Progress</h2>
+
+The project is being developed in multiple phases:
+
+### Create Repository for the Project on GitHub
+   * **Completed on:** 16/10/2024
+   * **Handled by:** Hriscu Alexandru-Gabriel
+
+### Early Development of README and UI
+   * **Completed on:** 06/01/2025
+   * **Handled by:** Hriscu Alexandru-Gabriel
+
+### UI Refinements and Interactive Map Fixes
+   * **Completed on:** 22–24/01/2025
+   * **Handled by:** Hriscu Alexandru-Gabriel
+
+### Reddit Data Collector API
+   * **Completed on:** 28/01/2025
+   * **Handled by:** Hriscu Alexandru-Gabriel
+
+### Backend Testing
+   * **Completed on:** 28/01/2025
+   * **Handled by:** Iațu Antonio
+
+### Heroku Testing
+   * **Completed on:** 28/01/2025
+   * **Handled by:** Iațu Antonio
+
+### Reddit Data Collector API - Stream Processing Approach
+   * **Completed on:** 29/01/2025
+   * Handled by: Hriscu Alexandru-Gabriel
+
+### Multiple Tests Fuseki - Heroku
+   * **Completed on:** 30/01/2025
+   * **Handled by:** Iațu Antonio
+
+### Machine Learning with LDA for Topic Modeling
+   * **Completed on:** 30/01/2025
+   * **Handled by:** Hriscu Alexandru-Gabriel
+
+### Test MongoDB - Heroku
+   * **Completed on:** 30/01/2025
+   * **Handled by:** Iațu Antonio
+
+### Applying ML with LDA for Topic Modeling over Comments
+   * **Completed on:** 31/01/2025
+   * **Handled by:** Hriscu Alexandru-Gabriel
+
+### DBpedia and Insert to Fuseki
+   * **Completed on:** 31/01/2025
+   * **Handled by:** Iațu Antonio
+
+### Posts and Comments in Fuseki
+   * **Completed on:** 31/01/2025
+   * **Handled by:** Iațu Antonio
+
+### Fix Functionalities of UI
+   * **Completed on:** 31/01/2025
+   * **Handled by:** Hriscu Alexandru-Gabriel
+
+### Make Relations and Send Them to Fuseki
+   * **Completed on:** 01/02/2025
+   * **Handled by:** Iațu Antonio
+
+### Fix Aspect of UI
+   * **Completed on:** 01/02/2025
+   * **Handled by:** Hriscu Alexandru-Gabriel
+
+### Integrate LICENSE MIT and Work on README
+   * **Completed on:** 01/02/2025
+   * **Handled by:** Hriscu Alexandru-Gabriel
+
+### Endpoint for Frontend
+   * **Completed on:** 02/02/2025
+   * **Handled by:** Iațu Antonio
+
+### Preparing Deliverables
+   * **Completed on:** 02/02/2025
+   * **Handled by:** Hriscu Alexandru-Gabriel
 <p><h2> Tech Stack </h2></p>
 <ul>
 <li><strong>Client:</strong> <a href="https://reactjs.org/">React.js</a></li>
