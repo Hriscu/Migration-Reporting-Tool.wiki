@@ -227,10 +227,10 @@ Distributed under the MIT License. <a href="https://github.com/Hriscu/Migration-
 <li><a href="https://praw.readthedocs.io/en/stable/">PRAW</a></li>
 <li><a href="https://asyncpraw.readthedocs.io/en/stable/">Async PRAW</a></li>
 <li><a href="https://devcenter.heroku.com/categories/reference">Heroku</a></li>
-<li><a href="https://github.com/RDFLib/sparqlwrapper"></a>sparqlwrapper</li>
-<li><a href="https://cloud.google.com/compute/docs/instances/"></a>Google Clound VM Instances</li>
-<li><a href="https://github.com/seatgeek/fuzzywuzzy"></a>fuzzywuzzy</li>
-<li><a href="https://github.com/RDFLib/pySHACL"></a>pySHACL</li>
+<li><a href="https://github.com/RDFLib/sparqlwrapper">sparqlwrapper</a></li>
+<li><a href="https://cloud.google.com/compute/docs/instances/">Google Clound VM Instances</a></li>
+<li><a href="https://github.com/seatgeek/fuzzywuzzy">fuzzywuzzy</a></li>
+<li><a href="https://github.com/RDFLib/pySHACL">pySHACL</a></li>
 <li><a href="https://jena.apache.org/documentation/javadoc.html">Fuseki</a></li>
-<li><a href="https://protege.stanford.edu/software.php"></a>Protégé</li>
+<li><a href="https://protege.stanford.edu/software.php">Protégé</a></li>
 </ul></body></html><!--EndFragment-->
